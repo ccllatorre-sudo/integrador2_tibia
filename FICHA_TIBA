@@ -1,0 +1,117 @@
+# 📋 FICHA TIBA Y PLANIFICACIÓN DEL SPRINT 1
+**Universidad Tecnológica del Perú – Sede Arequipa**  
+**Curso:** INTEGRADOR II: SISTEMAS (Código: 100000SI85)  
+**Ciclo Académico:** 2026 - II  
+
+---
+
+## 👥 1. DATOS DE LA CÉLULA DE TRABAJO Y EMPRESA
+
+* **Número de Grupo:** Grupo N° [____]
+* **Nombre de la Célula / Software Factory:** [Ejemplo: DevSolutions]
+
+### 🎭 Integrantes y Asignación de Roles Scrum:
+| Nombre Completo | Código de Alumno | Rol en Scrum | Especialidad Técnica (Front/Back/QA/DevOps) |
+| :--- | :---: | :---: | :---: |
+| cesar | UXXXXXXXX | **Product Owner (PO)** | [Especialidad] |
+| [Nombre Alumno 2] | UXXXXXXXX | **Scrum Master (SM)** | [Especialidad] |
+| [Nombre Alumno 3] | UXXXXXXXX | **Developer** | [Front-End / UX] |
+| [Nombre Alumno 4] | UXXXXXXXX | **Developer** | [Back-End / DB] |
+| [Nombre Alumno 5] | UXXXXXXXX | **Developer / QA** | [QA / Ciberseguridad] |
+
+### 🏢 Organización / Empresa Beneficiaria:
+* **Nombre de la Empresa:** [Nombre comercial de la empresa u organización real]
+* **Rubro / Sector:** [Ejemplo: Distribución de Alimentos / Clínica / Retail]
+* **Interlocutor / Contacto Clave:** [Nombre y Cargo del representante en la empresa]
+* **Acceso a Información:** [ ] Garantizado 100%
+
+---
+
+## 🎯 2. DELIMITACIÓN TÉCNICA DEL PROYECTO
+
+### 📌 Título del Proyecto de Software:
+> *"Desarrollo e implementación de un sistema web de [Nombre del sistema] para [Empresa] en [Arequipa]..."*
+
+### 🐟 Diagnóstico del Problema (Síntesis de Ishikawa):
+* **Efecto / Problema Central:** [Escribir de forma clara el dolor o ineficiencia principal]
+* **Causas Raíz Identificadas:**
+  1. *Procesos:* [Ejemplo: Registro manual e ineficiente en papel/Excel]
+  2. *Sistemas/Tecnología:* [Ejemplo: Ausencia de un software centralizado y seguro]
+  3. *Datos/Información:* [Ejemplo: Falta de reportes en tiempo real y pérdida de trazabilidad]
+
+### 🎯 Objetivo General:
+[Verbo en infinitivo + Objeto de software + Propósito o beneficio medible]
+
+---
+
+### 🛡️ Matriz de Alcance del Proyecto:
+
+| 🟢 INCLUYE (Dentro del Alcance) | 🔴 NO INCLUYE (Fuera del Alcance) |
+| :--- | :--- |
+| • [Módulo 1: Autenticación segura y gestión de usuarios] | • [Compra o mantenimiento de servidores físicos] |
+| • [Módulo 2: Registro y gestión del proceso principal] | • [Módulos avanzados fuera de la duración del semestre] |
+| • [Módulo 3: Reportes operativos y dashboards] | • [Desarrollo de aplicaciones nativas para Smart TV / IoT no contemplados] |
+| • [Despliegue inicial en arquitectura Cloud] | • [Soporte técnico post-terminación del ciclo académico] |
+
+---
+
+## 🚀 3. SPRINT BACKLOG INICIAL (SPRINT 1)
+
+**Sprint Goal (Objetivo del Sprint 1):**  
+> *"Configurar la arquitectura base, repositorio GitHub, y desarrollar los módulos de autenticación de usuarios y diseño del prototipo interactivo."*
+
+### 📝 Historias de Usuario (HUs) del Sprint 1:
+
+#### 🔹 Historia de Usuario 1 (HU01)
+* **ID:** `HU01`
+* **Título:** [Ejemplo: Inicio de Sesión de Usuarios]
+* **Estructura:** **Como** [Administrador/Cliente], **quiero** [autenticarme con usuario y contraseña], **para** [acceder al panel del sistema de forma segura].
+* **Criterios de Aceptación:**
+  - [ ] 1. Validar correo corporativo y contraseña no vacía.
+  - [ ] 2. Si las credenciales son incorrectas, mostrar alerta: *"Usuario o clave no válidos"*.
+  - [ ] 3. Bloqueo de seguridad al 3er intento fallido.
+  - [ ] 4. Retornar Token JWT para sesión activa.
+* **Estimación (Planning Poker):** [ 2 ] Puntos de Historia
+* **Asignado a:** [Nombre del Developer]
+
+---
+
+#### 🔹 Historia de Usuario 2 (HU02)
+* **ID:** `HU02`
+* **Título:** [Ejemplo: Registro de Transacción / Proceso Principal]
+* **Estructura:** **Como** [Operador], **quiero** [registrar una nueva solicitud en el formulario], **para** [procesar la atención en tiempo real].
+* **Criterios de Aceptación:**
+  - [ ] 1. Formulario con validación de campos obligatorios en el Front-End.
+  - [ ] 2. Almacenamiento directo en base de datos con timestamps.
+  - [ ] 3. Notificación emergente de éxito al completar el registro.
+* **Estimación (Planning Poker):** [ 5 ] Puntos de Historia
+* **Asignado a:** [Nombre del Developer]
+
+---
+
+#### 🔹 Historia de Usuario 3 (HU03)
+* **ID:** `HU03`
+* **Título:** [Ejemplo: Dashboard / Reporte General]
+* **Estructura:** **Como** [Gerente], **quiero** [visualizar un reporte gráfico de ventas/atenciones], **para** [tomar decisiones operativas].
+* **Criterios de Aceptación:**
+  - [ ] 1. Filtro por rango de fechas (Inicio - Fin).
+  - [ ] 2. Gráficos interactivos exportables a PDF / Excel.
+* **Estimación (Planning Poker):** [ 3 ] Puntos de Historia
+* **Asignado a:** [Nombre del Developer]
+
+---
+
+## 🔗 4. SETUP TÉCNICO Y ENLACES DE EVIDENCIA
+
+* **Repositorio Oficial en GitHub:**  
+  `https://github.com/[Usuario_o_Organizacion]/[Nombre_Repositorio]`
+
+* **Tablero Ágil del Proyecto (GitHub Projects / Jira / Trello):**  
+  `https://github.com/orgs/[Organizacion]/projects/[N°]`
+
+* **Canal Oficial de Comunicación Interna:**  
+  `[Grupo de Teams / WhatsApp / Slack]`
+
+---
+**Fecha de Aprobación Docente:** _____ / _____ / 2026  
+**Estado:** [ ] APROBADO CON LUZ VERDE  |  [ ] CON OBSERVACIONES
